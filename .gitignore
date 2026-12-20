@@ -16,4 +16,4 @@ bin/
 Thumbs.db
 
 
-!evidencias/**/*.log
+!Docs/evidencias/**/*.log
