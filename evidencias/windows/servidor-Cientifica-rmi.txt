@@ -1,0 +1,22 @@
+$ java -cp bin ServidorCalculadora Cientifica 192.168.100.6 1100 5-12
+   [12] valorAbsoluto(x)                 Valor absoluto (módulo) de x
+No cliente : conectar 192.168.100.6 1100 Cientifica
+Servidor iniciado. Aguardando chamadas (Ctrl+C para encerrar)...
+[00:50:44] #1 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[00:50:44] #2 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[00:51:42] #3 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[00:52:42] #4 buscarMetodo(8) -> fatorial(n)  (cliente 192.168.100.6)
+[00:52:49] #5 fatorial(8) -> 40320  (cliente 192.168.100.6)
+[00:53:08] #6 buscarMetodo(6) -> raizQuadrada(x)  (cliente 192.168.100.6)
+[00:53:12] #7 raizQuadrada(121) -> 11  (cliente 192.168.100.6)
+[00:53:24] #8 buscarMetodo(7) -> resto(a, b)  (cliente 192.168.100.6)
+[00:53:30] #9 resto(114, 2) -> 0  (cliente 192.168.100.6)
+[00:53:36] #10 buscarMetodo(7) -> resto(a, b)  (cliente 192.168.100.6)
+[00:53:42] #11 resto(11, 3) -> 2  (cliente 192.168.100.6)
+[00:53:51] #12 buscarMetodo(5) -> potencia(base, expoente)  (cliente 192.168.100.6)
+[00:54:02] #13 potencia(7, 7) -> 823543  (cliente 192.168.100.6)
+[00:54:28] #14 buscarMetodo(11) -> logaritmo(x, base)  (cliente 192.168.100.6)
+[00:54:34] #15 logaritmo(6, 9) -> 0.8154648768  (cliente 192.168.100.6)
+[00:55:04] #16 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[00:55:04] #17 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+
