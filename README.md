@@ -41,7 +41,7 @@ calculadora-rmi/
 │   ├── Formatador.java             leitura/formatação de números
 │   └── *Exception.java             OperacaoInvalida, DivisaoPorZero, MetodoIndisponivel
 ├── Docs/
-│   ├── evidencias/
+│   ├── TESTES/
 │   │   ├── windows/
 │   │   ├── linux/
 │   │   └── vm/
@@ -212,7 +212,7 @@ comando é repetido na saída, o que facilita gerar sessões para o relatório.
 5. O log de chamadas remotas fica recolhido no rodapé (mostra só a última linha); clique nele
    para abrir o histórico completo.
 
-As capturas de tela e os registros de execução estão organizados em `Docs/evidencias/`,
+As capturas de tela e os registros de execução estão organizados em `Docs/TESTES/`,
 separados por ambiente:
 
 - `windows/`: execução dos servidores e clientes no Windows.
@@ -277,7 +277,7 @@ utilizando OpenJDK 21.
 - Inicialização do servidor Básico na porta 1099.
 - Inicialização do servidor Científico na porta 1100.
 - Conexão dos clientes aos servidores.
-- Registros e capturas de tela disponíveis em `Docs/evidencias/windows/`.
+- Registros e capturas de tela disponíveis em `Docs/TESTES/windows/`.
 
 ### Linux Mint (máquina virtual)
 
@@ -286,7 +286,7 @@ utilizando OpenJDK 21.
 - Conexão do cliente Linux ao servidor Científico executado no Windows.
 - Teste de operações remotas, incluindo cálculo de fatorial.
 - Comunicação entre sistemas operacionais diferentes.
-- Evidências disponíveis em `Docs/evidencias/vm/`.
+- Evidências disponíveis em `Docs/TESTES/vm/`.
 
 ### Testes funcionais adicionais documentados anteriormente
 
@@ -300,9 +300,18 @@ utilizando OpenJDK 21.
 - timeout de 5 s ao conectar a um IP inalcançável;
 - cliente gráfico conectado a dois servidores: busca por código, execução e erro vindo do servidor.
 
-Os testes em Linux nativo ainda estão pendentes. A pasta correspondente está em
-`Docs/evidencias/linux/` e poderá receber as capturas e registros quando esses testes forem
-realizados.
+### Testes realizados no Linux nativo
+
+Os testes foram realizados no Linux nativo, utilizando o endereço IP `192.168.100.6`.
+
+- Compilação do projeto com `./compilar.sh`.
+- Inicialização do servidor Básico na porta `1099`, disponibilizando os métodos 1 a 4.
+- Inicialização do servidor Científico na porta `1100`, disponibilizando os métodos 5 a 12.
+- Inicialização do cliente gráfico Swing por meio de `./cliente-gui.sh`.
+- Conexão do cliente gráfico com os dois servidores locais.
+- Execução de operações de soma no servidor Básico e fatorial no servidor Científico, com resultados corretos.
+
+As capturas de tela e os registros dos servidores estão disponíveis em `Docs/TESTES/linux/`.
 
 No terminal do Windows, se os acentos aparecerem incorretamente, execute `chcp 65001` antes
 de iniciar a aplicação.

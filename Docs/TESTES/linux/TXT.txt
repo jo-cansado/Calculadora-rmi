@@ -1,0 +1,79 @@
+Execução dos servidores no Linux nativo
+
+Os servidores Básico e Científico foram iniciados localmente no Linux, utilizando o endereço IP `192.168.100.6`.
+
+-Servidor Básico: porta `1099`, disponibilizando os métodos de cálculo básicos (1 a 4):
+
+=== Servidor de Calculadora RMI ===
+Repositório : Basica
+Endereço    : 192.168.100.6:1099 (registry criado por este servidor)
+Métodos (4):
+   [ 1] soma(a, b)                       Soma a + b
+   [ 2] subtrai(a, b)                    Subtrai a - b
+   [ 3] multiplica(a, b)                 Multiplica a * b
+   [ 4] divide(a, b)                     Divide a / b
+No cliente : conectar 192.168.100.6 1099 Basica
+Servidor iniciado. Aguardando chamadas (Ctrl+C para encerrar)...
+[05:33:38] #1 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:33:38] #2 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:33:38] #3 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:33:38] #4 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+[05:33:55] #5 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:33:55] #6 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:33:55] #7 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+[05:33:58] #8 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:33:58] #9 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:33:58] #10 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+[05:33:59] #11 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:33:59] #12 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:33:59] #13 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+[05:39:00] #14 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:39:00] #15 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:39:00] #16 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+[05:39:21] #17 soma(6, 2) -> 8  (cliente 192.168.100.6)
+[05:40:40] #18 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[05:40:40] #19 getQuantidadeMetodos() -> 4  (cliente 192.168.100.6)
+[05:40:40] #20 listarMetodos() -> 4 métodos  (cliente 192.168.100.6)
+
+
+- **Servidor Científico:** porta `1100`, disponibilizando os métodos científicos (5 a 12):
+
+/servidor.sh Cientifica 192.168.100.6 1100 5-12
+=== Servidor de Calculadora RMI ===
+Repositório : Cientifica
+Endereço    : 192.168.100.6:1100 (registry criado por este servidor)
+Métodos (8):
+   [ 5] potencia(base, expoente)         Eleva a base ao expoente
+   [ 6] raizQuadrada(x)                  Raiz quadrada de x
+   [ 7] resto(a, b)                      Resto da divisão de a por b
+   [ 8] fatorial(n)                      Fatorial de n (inteiro de 0 a 170)
+   [ 9] porcentagem(valor, percentual)   Calcula percentual% de valor
+   [10] aleatorio(min, max)              Inteiro aleatório entre min e max (inclusive)
+   [11] logaritmo(x, base)               Logaritmo de x na base informada
+   [12] valorAbsoluto(x)                 Valor absoluto (módulo) de x
+No cliente : conectar 192.168.100.6 1100 Cientifica
+Servidor iniciado. Aguardando chamadas (Ctrl+C para encerrar)...
+[05:33:52] #1 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:33:52] #2 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:33:52] #3 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:33:52] #4 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[05:33:56] #5 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:33:56] #6 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:33:56] #7 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[05:33:58] #8 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:33:58] #9 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:33:58] #10 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[05:34:01] #11 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:34:01] #12 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:34:01] #13 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[05:39:36] #14 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:39:36] #15 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:39:36] #16 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+[05:39:45] #17 fatorial(54) -> 2.3084369734E71  (cliente 192.168.100.6)
+[05:40:47] #18 getNomeRepositorio() -> Cientifica  (cliente 192.168.100.6)
+[05:40:47] #19 getQuantidadeMetodos() -> 8  (cliente 192.168.100.6)
+[05:40:47] #20 listarMetodos() -> 8 métodos  (cliente 192.168.100.6)
+
+
+
+Ambos permaneceram ativos durante os testes, permitindo que o cliente gráfico Swing se conectasse e executasse operações com sucesso.
