@@ -14,3 +14,6 @@ bin/
 # Sistema operacional
 .DS_Store
 Thumbs.db
+
+
+!evidencias/**/*.log

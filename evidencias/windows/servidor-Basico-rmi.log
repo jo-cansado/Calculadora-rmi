@@ -1,0 +1,53 @@
+=== Servidor de Calculadora RMI ===
+Repositório : Basica
+Endereço    : 192.168.100.6:1099 (registry criado por este servidor)
+Métodos (12):
+   [ 1] soma(a, b)                       Soma a + b
+   [ 2] subtrai(a, b)                    Subtrai a - b
+   [ 3] multiplica(a, b)                 Multiplica a * b
+   [ 4] divide(a, b)                     Divide a / b
+   [ 5] potencia(base, expoente)         Eleva a base ao expoente
+   [ 6] raizQuadrada(x)                  Raiz quadrada de x
+   [ 7] resto(a, b)                      Resto da divisão de a por b
+   [ 8] fatorial(n)                      Fatorial de n (inteiro de 0 a 170)
+   [ 9] porcentagem(valor, percentual)   Calcula percentual% de valor
+   [10] aleatorio(min, max)              Inteiro aleatório entre min e max (inclusive)
+   [11] logaritmo(x, base)               Logaritmo de x na base informada
+   [12] valorAbsoluto(x)                 Valor absoluto (módulo) de x
+No cliente : conectar 192.168.100.6 1099 Basica
+Servidor iniciado. Aguardando chamadas (Ctrl+C para encerrar)...
+[19:53:55] #1 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[19:53:55] #2 getQuantidadeMetodos() -> 12  (cliente 192.168.100.6)
+[19:53:59] #3 buscarMetodo(1) -> soma(a, b)  (cliente 192.168.100.6)
+[19:54:05] #4 soma(1, 112) -> 113  (cliente 192.168.100.6)
+[19:55:20] #5 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[19:55:20] #6 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[19:55:20] #7 getQuantidadeMetodos() -> 12  (cliente 192.168.100.6)
+[19:55:20] #8 listarMetodos() -> 12 métodos  (cliente 192.168.100.6)
+[20:07:45] #9 subtrai(20, 3) -> 17  (cliente 192.168.100.6)
+[20:07:55] #10 potencia(10, 2) -> 100  (cliente 192.168.100.6)
+[20:08:02] #11 raizQuadrada(2) -> 1.4142135624  (cliente 192.168.100.6)
+[20:08:04] #12 raizQuadrada(22) -> 4.6904157598  (cliente 192.168.100.6)
+[20:08:06] #13 raizQuadrada(24) -> 4.8989794856  (cliente 192.168.100.6)
+[20:08:07] #14 raizQuadrada(25) -> 5  (cliente 192.168.100.6)
+[20:08:10] #15 raizQuadrada(1) -> 1  (cliente 192.168.100.6)
+[20:08:11] #16 raizQuadrada(12) -> 3.4641016151  (cliente 192.168.100.6)
+[20:08:13] #17 raizQuadrada(3) -> 1.7320508076  (cliente 192.168.100.6)
+[20:08:15] #18 raizQuadrada(2) -> 1.4142135624  (cliente 192.168.100.6)
+[20:08:17] #19 raizQuadrada(4) -> 2  (cliente 192.168.100.6)
+[20:08:18] #20 raizQuadrada(6) -> 2.4494897428  (cliente 192.168.100.6)
+[20:08:19] #21 raizQuadrada(7) -> 2.6457513111  (cliente 192.168.100.6)
+[20:08:21] #22 raizQuadrada(8) -> 2.8284271247  (cliente 192.168.100.6)
+[20:08:23] #23 raizQuadrada(6) -> 2.4494897428  (cliente 192.168.100.6)
+[20:08:25] #24 raizQuadrada(5) -> 2.2360679775  (cliente 192.168.100.6)
+[20:08:27] #25 raizQuadrada(4) -> 2  (cliente 192.168.100.6)
+[20:08:34] #26 raizQuadrada(48) -> 6.9282032303  (cliente 192.168.100.6)
+[20:08:35] #27 raizQuadrada(8) -> 2.8284271247  (cliente 192.168.100.6)
+[20:08:37] #28 raizQuadrada(9) -> 3  (cliente 192.168.100.6)
+[20:08:50] #29 porcentagem(12, 2) -> 0.24  (cliente 192.168.100.6)
+[20:08:59] #30 valorAbsoluto(10) -> 10  (cliente 192.168.100.6)
+[20:09:04] #31 valorAbsoluto(2) -> 2  (cliente 192.168.100.6)
+[20:09:14] #32 aleatorio(0, 100) -> 6  (cliente 192.168.100.6)
+[20:34:04] #33 getNomeRepositorio() -> Basica  (cliente 192.168.100.6)
+[20:34:04] #34 getQuantidadeMetodos() -> 12  (cliente 192.168.100.6)
+[20:34:04] #35 listarMetodos() -> 12 métodos  (cliente 192.168.100.6)
